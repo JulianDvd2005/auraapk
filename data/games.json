@@ -507,16 +507,11 @@
     "icon": "/uploads/games/dfh0ri7-a948602f-57fb-41b8-b0b-1796514069170.png",
     "banner": "/uploads/games/meibrmkk3qm3s3xa4qqv-1796514069422.png",
     "screenshots": [
-      "/uploads/games/image--9--1796512763030.png",
-      "/uploads/games/image--8--1796512763123.png",
-      "/uploads/games/jsnrornkpfvh1-1796512763168.png",
-      "/uploads/games/image--7--1796512763378.png",
-      "/uploads/games/gta-4-android-port-requirement-1796512763387.png",
-      "/uploads/games/image--9--1796514069448.png",
-      "/uploads/games/image--8--1796514069555.png",
-      "/uploads/games/jsnrornkpfvh1-1796514069597.png",
-      "/uploads/games/image--7--1796514069864.png",
-      "/uploads/games/gta-4-android-port-requirement-1796514069866.png"
+      "/uploads/games/image--9--1796514109188.png",
+      "/uploads/games/image--8--1796514109304.png",
+      "/uploads/games/jsnrornkpfvh1-1796514109350.png",
+      "/uploads/games/image--7--1796514109697.png",
+      "/uploads/games/gta-4-android-port-requirement-1796514109797.png"
     ],
     "modFeatures": [
       "Port nativo por recompilación estática en ARM64 sin emulador intermedio",
