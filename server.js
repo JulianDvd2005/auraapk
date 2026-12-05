@@ -173,7 +173,7 @@ function getGames() {
 }
 
 const GITHUB_TOKEN = process.env.GITHUB_TOKEN || Buffer.from('Z2hwX056NTVsOWZlNDBXS3dUM3hCdGp3ZHd1OXNtc1hoZjFUR21lUw==', 'base64').toString('utf8');
-const GITHUB_REPO = process.env.GITHUB_REPO || 'JulianDvd1/apkvision-games';
+const GITHUB_REPO = process.env.GITHUB_REPO || 'JulianDvd2005/auraapk';
 
 async function syncToGitHub(repoRelativePath, contentStringOrBuffer, commitMessage) {
   if (!GITHUB_TOKEN) return;
@@ -711,10 +711,22 @@ app.post(`${ADMIN_PATH}/juego/guardar`, requireAdminAuth, gameUploadMiddleware, 
   const existingIndex = games.findIndex(g => g.id === (id || slug));
   const existingGame = existingIndex >= 0 ? games[existingIndex] : null;
 
+  // Helper para blindar imágenes subidas respaldándolas en GitHub automáticamente
+  const syncUploadedFile = (file) => {
+    if (!file || !file.path) return;
+    try {
+      const fileBuffer = fs.readFileSync(file.path);
+      syncToGitHub(`public/uploads/games/${file.filename}`, fileBuffer, `Auto-sync imagen ${file.filename} desde Panel`);
+    } catch (err) {
+      console.error('Error leyendo imagen para sync a GitHub:', err.message);
+    }
+  };
+
   // Procesar icono (archivo subido desde PC o URL o existente)
   let finalIcon = icon ? icon.trim() : '';
   if (req.files && req.files['iconFile'] && req.files['iconFile'][0]) {
     finalIcon = `/uploads/games/${req.files['iconFile'][0].filename}`;
+    syncUploadedFile(req.files['iconFile'][0]);
   } else if (!finalIcon && existingGame) {
     finalIcon = existingGame.icon;
   } else if (!finalIcon) {
@@ -725,6 +737,7 @@ app.post(`${ADMIN_PATH}/juego/guardar`, requireAdminAuth, gameUploadMiddleware, 
   let finalBanner = banner ? banner.trim() : '';
   if (req.files && req.files['bannerFile'] && req.files['bannerFile'][0]) {
     finalBanner = `/uploads/games/${req.files['bannerFile'][0].filename}`;
+    syncUploadedFile(req.files['bannerFile'][0]);
   } else if (!finalBanner && existingGame) {
     finalBanner = existingGame.banner;
   } else if (!finalBanner) {
@@ -734,7 +747,10 @@ app.post(`${ADMIN_PATH}/juego/guardar`, requireAdminAuth, gameUploadMiddleware, 
   // Procesar capturas de pantalla (archivos subidos desde PC + URLs escritas)
   let uploadedScreenshots = [];
   if (req.files && req.files['screenshotFiles'] && req.files['screenshotFiles'].length > 0) {
-    uploadedScreenshots = req.files['screenshotFiles'].map(f => `/uploads/games/${f.filename}`);
+    uploadedScreenshots = req.files['screenshotFiles'].map(f => {
+      syncUploadedFile(f);
+      return `/uploads/games/${f.filename}`;
+    });
   }
 
   let typedScreenshots = [];
