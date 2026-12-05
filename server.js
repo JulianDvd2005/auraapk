@@ -11,7 +11,7 @@ require('dotenv').config();
 const app = express();
 const PORT = process.env.PORT || 3000;
 const ADMIN_PATH = process.env.ADMIN_SECRET_PATH || '/gestion-privada-apk';
-const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'admin12345';
+const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'Comandos12!';
 
 // Configuración de Multer para subida de imágenes desde PC
 const uploadsDir = path.join(__dirname, 'public', 'uploads', 'games');
