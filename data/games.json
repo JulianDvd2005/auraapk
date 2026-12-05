@@ -1,49 +1,5 @@
 [
   {
-    "id": "gta-iv-port-nativo-android",
-    "slug": "gta-iv-port-nativo-android",
-    "title": "GTA IV Port Nativo Android",
-    "shortDescription": "",
-    "description": "",
-    "category": "Deportes",
-    "badge": "Port Nativo",
-    "version": "v1.2.5",
-    "size": "6.9 GB",
-    "requiresAndroid": "Android 6.0+",
-    "developer": "Rockstar Games",
-    "updatedAt": "2026-12-05",
-    "rating": 5,
-    "downloadsCount": "10K",
-    "icon": "/uploads/games/dfh0ri7-a948602f-57fb-41b8-b0b-1796512762881.png",
-    "banner": "/uploads/games/meibrmkk3qm3s3xa4qqv-1796512763009.png",
-    "screenshots": [
-      "/uploads/games/image--9--1796512763030.png",
-      "/uploads/games/image--8--1796512763123.png",
-      "/uploads/games/jsnrornkpfvh1-1796512763168.png",
-      "/uploads/games/image--7--1796512763378.png",
-      "/uploads/games/gta-4-android-port-requirement-1796512763387.png"
-    ],
-    "modFeatures": [],
-    "downloadUrl": "https://github.com/vaduur/LibertyRecompAndroid/releases/download/v0.5.9.3/LibertyRecompAndroid-v0.5.9.3.apk",
-    "downloadFiles": [
-      {
-        "name": "Instalador Principal APK",
-        "type": "APK",
-        "size": "45.1 MB",
-        "badge": "Principal",
-        "url": "https://github.com/vaduur/LibertyRecompAndroid/releases/download/v0.5.9.3/LibertyRecompAndroid-v0.5.9.3.apk"
-      },
-      {
-        "name": "Datos ISO",
-        "type": "ISO",
-        "size": "6.8 GB",
-        "badge": "Descarga Directa",
-        "url": "https://gofile.io/d/Oa9RswXZ"
-      }
-    ],
-    "featured": true
-  },
-  {
     "id": "gta-san-andreas-definitive-apk",
     "slug": "gta-san-andreas-definitive-apk",
     "title": "GTA: San Andreas – Definitive Edition APK + MOD 60 FPS (Rockstar Version)",
