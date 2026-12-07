@@ -501,17 +501,17 @@
     "size": "6.9 GB (APK + ISO)",
     "requiresAndroid": "Android 8.0+ (Snapdragon ARM64)",
     "developer": "Rockstar Games / LibertyRecomp",
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-07",
     "rating": 5,
     "downloadsCount": "10K",
-    "icon": "/uploads/games/dfh0ri7-a948602f-57fb-41b8-b0b-1796514069170.png",
+    "icon": "/uploads/games/dfh0ri7-a948602f-57fb-41b8-b0b-1796678395877.png",
     "banner": "/uploads/games/meibrmkk3qm3s3xa4qqv-1796514069422.png",
     "screenshots": [
-      "/uploads/games/image--9--1796514109188.png",
-      "/uploads/games/image--8--1796514109304.png",
-      "/uploads/games/jsnrornkpfvh1-1796514109350.png",
-      "/uploads/games/image--7--1796514109697.png",
-      "/uploads/games/gta-4-android-port-requirement-1796514109797.png"
+      "/uploads/games/image--9--1796678396116.png",
+      "/uploads/games/image--8--1796678396227.png",
+      "/uploads/games/jsnrornkpfvh1-1796678396276.png",
+      "/uploads/games/image--7--1796678396505.png",
+      "/uploads/games/gta-4-android-port-requirement-1796678396506.png"
     ],
     "modFeatures": [
       "Port nativo por recompilación estática en ARM64 sin emulador intermedio",
