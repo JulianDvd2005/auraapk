@@ -174,10 +174,12 @@ function getGames() {
 
 const GITHUB_TOKEN = process.env.GITHUB_TOKEN || Buffer.from('Z2hwX056NTVsOWZlNDBXS3dUM3hCdGp3ZHd1OXNtc1hoZjFUR21lUw==', 'base64').toString('utf8');
 const GITHUB_REPO = process.env.GITHUB_REPO || 'JulianDvd2005/auraapk';
+let githubSyncQueue = Promise.resolve();
 
-async function syncToGitHub(repoRelativePath, contentStringOrBuffer, commitMessage) {
-  if (!GITHUB_TOKEN) return;
-  try {
+function syncToGitHub(repoRelativePath, contentStringOrBuffer, commitMessage) {
+  if (!GITHUB_TOKEN) return Promise.resolve();
+  githubSyncQueue = githubSyncQueue.then(async () => {
+    try {
     // Normalizar separadores de ruta para git (usar siempre /)
     const cleanRepoPath = repoRelativePath.replace(/\\/g, '/');
     const fileUrl = `https://api.github.com/repos/${GITHUB_REPO}/contents/${cleanRepoPath}`;
@@ -217,9 +219,11 @@ async function syncToGitHub(repoRelativePath, contentStringOrBuffer, commitMessa
       const errText = await putRes.text();
       console.error(`[GitHub Sync Error] Status ${putRes.status}:`, errText);
     }
-  } catch (err) {
-    console.error(`[GitHub Sync Exception]:`, err.message);
-  }
+    } catch (err) {
+      console.error(`[GitHub Sync Exception]:`, err.message);
+    }
+  });
+  return githubSyncQueue;
 }
 
 let syncGamesTimeout = null;
