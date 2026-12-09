@@ -794,6 +794,13 @@ app.post(`${ADMIN_PATH}/juego/guardar`, requireAdminAuth, gameUploadMiddleware, 
     featured: featured === 'on' || featured === true || featured === 'true'
   };
 
+  // Si se marca como destacado, desmarcar los demás para que este pase al Hero principal
+  if (gameData.featured) {
+    games.forEach(g => {
+      g.featured = false;
+    });
+  }
+
   if (existingIndex >= 0) {
     games[existingIndex] = { ...games[existingIndex], ...gameData };
   } else {
