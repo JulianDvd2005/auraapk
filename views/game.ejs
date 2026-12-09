@@ -219,7 +219,7 @@
         </p>
       </div>
 
-      <% const smartLinkUrl = (typeof adsConfig !== 'undefined' && adsConfig && adsConfig.enabled && adsConfig.slots && adsConfig.slots.directLink && adsConfig.slots.directLink.enabled && adsConfig.slots.directLink.url && adsConfig.slots.directLink.url.startsWith('http')) ? adsConfig.slots.directLink.url : ''; %>
+      <% const smartLinkUrl = (typeof adsConfig !== 'undefined' && adsConfig && adsConfig.enabled && adsConfig.settings && adsConfig.settings.directLinkBeforeDownload && adsConfig.slots && adsConfig.slots.directLinkUrl && adsConfig.slots.directLinkUrl.startsWith('http')) ? adsConfig.slots.directLinkUrl : ''; %>
       <% if (game.downloadFiles && game.downloadFiles.length > 0) { %>
         <div style="display: flex; flex-direction: column; gap: 12px; max-width: 540px; margin: 0 auto;">
           <% game.downloadFiles.forEach((file, fIdx) => { %>
