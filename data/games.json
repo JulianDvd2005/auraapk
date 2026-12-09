@@ -554,8 +554,8 @@
     "updatedAt": "2026-12-09",
     "rating": 4.9,
     "downloadsCount": "10K",
-    "icon": "/images/placeholder-game.svg",
-    "banner": "/images/placeholder-game.svg",
+    "icon": "/uploads/games/image--10--1796857241031.png",
+    "banner": "/uploads/games/image--11--1796857241306.png",
     "screenshots": [
       "/images/placeholder-game.svg"
     ],
@@ -566,7 +566,15 @@
       "Gráficos 3D de nueva generación, conducción y combates en tercera persona"
     ],
     "downloadUrl": "#",
-    "downloadFiles": [],
+    "downloadFiles": [
+      {
+        "name": "Grand Theft Auto VI (v1.0.2.1 Xbox Series Recompile + Americas Launcher) (XBOX RECOMPILE)",
+        "type": "APK",
+        "size": "147.4 GB",
+        "badge": "Principal",
+        "url": "#"
+      }
+    ],
     "featured": true
   }
 ]
