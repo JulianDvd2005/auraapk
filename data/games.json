@@ -541,10 +541,10 @@
   },
   {
     "id": "grand-theft-auto-6-xbox-recompile",
-    "slug": "grand-theft-auto-6-xbox-recompile",
+    "slug": "grand-theft-auto-vi-v1021-xbox-series-recompile-americas-launcher",
     "title": "Grand Theft Auto VI (v1.0.2.1 Xbox Series Recompile + Americas Launcher)",
     "shortDescription": "Explora Leonida y las calles de Vice City en Grand Theft Auto VI (v1.0.2.1 Xbox Series Recompile). Mundo abierto de nueva generación en tercera persona con soporte MULTI13 (incluye Español) y Americas Launcher integrado.",
-    "description": "¡Bienvenido de nuevo a **Leonida**! **Grand Theft Auto VI** regresa más ambicioso que nunca con esta edición **v1.0.2.1 Xbox Series Recompile + Americas Launcher**, llevando la experiencia de mundo abierto de nueva generación de **Rockstar Games** con todo su apartado visual, conducción, tiroteos en tercera persona y una historia llena de acción.\n\nRecorre la vibrante metrópolis de **Vice City** y sus alrededores en el estado de Leonida: desde playas soleadas y autopistas interminables hasta pantanos, clubes nocturnos y distritos financieros, disfrutando de una narrativa cinematográfica de alto impacto y libertad total en un mapa colosal.\n\n---\n\n### 🔥 Características Principales\n\n* **Mundo Abierto Masivo (Leonida & Vice City):** Explora ciudades detalladas, zonas rurales, costas y entornos dinámicos con ciclos de día y noche y clima realista.\n* **Americas Launcher Integrado:** Incluye el lanzador **Americas Launcher** para gestionar el arranque, idioma y configuración gráfica de forma rápida y sencilla.\n* **Versión v1.0.2.1 (Xbox Series Recompile):** Compilación optimizada con mejoras de rendimiento y estabilidad.\n* **Soporte Multi-Idioma (MULTI13):** Compatible con 13 idiomas oficiales, incluyendo **Español**, Inglés, Francés, Alemán, Italiano, Portugués y Ruso.\n* **Acción y Conducción de Nueva Generación:** Físicas de vehículos mejoradas, amplio arsenal de armas y combates en tercera persona.\n\n---\n\n### ⚙️ Especificaciones Técnicas\n\n* **Versión:** v1.0.2.1 (Xbox Series Recompile + Americas Launcher)\n* **Género:** Acción, Disparos (Shooter), Conducción, Mundo Abierto, 3D\n* **Desarrollador:** Rockstar Games\n* **Idiomas:** MULTI13 (Español, Inglés, Ruso, entre otros)\n* **Tamaño Original:** 208.8 GB\n* **Tamaño del Paquete:** 147.4 GB",
+    "description": "¡Bienvenido de nuevo a **Leonida**! **Grand Theft Auto VI** regresa más ambicioso que nunca con esta edición **v1.0.2.1 Xbox Series Recompile + Americas Launcher**, llevando la experiencia de mundo abierto de nueva generación de **Rockstar Games** con todo su apartado visual, conducción, tiroteos en tercera persona y una historia llena de acción.\r\n\r\nRecorre la vibrante metrópolis de **Vice City** y sus alrededores en el estado de Leonida: desde playas soleadas y autopistas interminables hasta pantanos, clubes nocturnos y distritos financieros, disfrutando de una narrativa cinematográfica de alto impacto y libertad total en un mapa colosal.\r\n\r\n---\r\n\r\n### 🔥 Características Principales\r\n\r\n* **Mundo Abierto Masivo (Leonida & Vice City):** Explora ciudades detalladas, zonas rurales, costas y entornos dinámicos con ciclos de día y noche y clima realista.\r\n* **Americas Launcher Integrado:** Incluye el lanzador **Americas Launcher** para gestionar el arranque, idioma y configuración gráfica de forma rápida y sencilla.\r\n* **Versión v1.0.2.1 (Xbox Series Recompile):** Compilación optimizada con mejoras de rendimiento y estabilidad.\r\n* **Soporte Multi-Idioma (MULTI13):** Compatible con 13 idiomas oficiales, incluyendo **Español**, Inglés, Francés, Alemán, Italiano, Portugués y Ruso.\r\n* **Acción y Conducción de Nueva Generación:** Físicas de vehículos mejoradas, amplio arsenal de armas y combates en tercera persona.\r\n\r\n---\r\n\r\n### ⚙️ Especificaciones Técnicas\r\n\r\n* **Versión:** v1.0.2.1 (Xbox Series Recompile + Americas Launcher)\r\n* **Género:** Acción, Disparos (Shooter), Conducción, Mundo Abierto, 3D\r\n* **Desarrollador:** Rockstar Games\r\n* **Idiomas:** MULTI13 (Español, Inglés, Ruso, entre otros)\r\n* **Tamaño Original:** 208.8 GB\r\n* **Tamaño del Paquete:** 147.4 GB",
     "category": "Acción",
     "badge": "XBOX RECOMPILE",
     "version": "v1.0.2.1",
@@ -553,18 +553,20 @@
     "developer": "Rockstar Games",
     "updatedAt": "2026-12-09",
     "rating": 4.9,
-    "downloadsCount": "250K+",
+    "downloadsCount": "10K",
     "icon": "/images/placeholder-game.svg",
     "banner": "/images/placeholder-game.svg",
-    "screenshots": [],
+    "screenshots": [
+      "/images/placeholder-game.svg"
+    ],
     "modFeatures": [
       "Versión v1.0.2.1 Xbox Series Recompile con Americas Launcher integrado",
       "Mundo abierto masivo ambientado en Vice City y el estado de Leonida",
       "Soporte oficial MULTI13 (incluye Español e Inglés)",
       "Gráficos 3D de nueva generación, conducción y combates en tercera persona"
     ],
-    "downloadUrl": "",
+    "downloadUrl": "#",
     "downloadFiles": [],
-    "featured": false
+    "featured": true
   }
 ]
