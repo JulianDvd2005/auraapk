@@ -1120,6 +1120,8 @@
             <label class="form-label" style="font-size: 0.8rem;">Tipo de Archivo</label>
             <select name="file_type[]" class="form-control">
               <option value="APK" ${type === 'APK' ? 'selected' : ''}>APK (Instalador)</option>
+              <option value="RAR" ${type === 'RAR' ? 'selected' : ''}>RAR (Archivo Comprimido)</option>
+              <option value="PARTE" ${type === 'PARTE' ? 'selected' : ''}>PARTE (Dividido)</option>
               <option value="ISO" ${type === 'ISO' ? 'selected' : ''}>ISO (ROM de Juego)</option>
               <option value="OBB" ${type === 'OBB' ? 'selected' : ''}>OBB (Datos adicionales)</option>
               <option value="ZIP / HD" ${type.includes('ZIP') || type.includes('HD') ? 'selected' : ''}>ZIP / Texturas HD</option>
