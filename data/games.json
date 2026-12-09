@@ -501,10 +501,10 @@
     "size": "6.9 GB (APK + ISO)",
     "requiresAndroid": "Android 8.0+ (Snapdragon ARM64)",
     "developer": "Rockstar Games / LibertyRecomp",
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-09",
     "rating": 5,
     "downloadsCount": "10K",
-    "icon": "/uploads/games/dfh0ri7-a948602f-57fb-41b8-b0b-1796678395877.png",
+    "icon": "/uploads/games/dfh0ri7-a948602f-57fb-41b8-b0b-1796859690935.png",
     "banner": "/uploads/games/meibrmkk3qm3s3xa4qqv-1796514069422.png",
     "screenshots": [
       "/uploads/games/image--9--1796678396116.png",
@@ -555,14 +555,13 @@
     "rating": 4.9,
     "downloadsCount": "10K",
     "icon": "/uploads/games/image--10--1796857241031.png",
-    "banner": "/uploads/games/image--11--1796857241306.png",
+    "banner": "/uploads/games/image--11--1796859712728.png",
     "screenshots": [
-      "/images/placeholder-game.svg",
-      "/uploads/games/image--16--1796857390500.png",
-      "/uploads/games/image--15--1796857391174.png",
-      "/uploads/games/image--14--1796857391282.png",
-      "/uploads/games/image--13--1796857391386.png",
-      "/uploads/games/image--12--1796857391439.png"
+      "/uploads/games/image--16--1796859713064.png",
+      "/uploads/games/image--15--1796859713219.png",
+      "/uploads/games/image--14--1796859713287.png",
+      "/uploads/games/image--13--1796859713352.png",
+      "/uploads/games/image--12--1796859713493.png"
     ],
     "modFeatures": [
       "Versión v1.0.2.1 Xbox Series Recompile con Americas Launcher integrado",
