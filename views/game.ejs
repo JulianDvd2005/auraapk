@@ -219,17 +219,18 @@
         </p>
       </div>
 
+      <% const smartLinkUrl = (typeof adsConfig !== 'undefined' && adsConfig && adsConfig.enabled && adsConfig.slots && adsConfig.slots.directLink && adsConfig.slots.directLink.enabled && adsConfig.slots.directLink.url && adsConfig.slots.directLink.url.startsWith('http')) ? adsConfig.slots.directLink.url : ''; %>
       <% if (game.downloadFiles && game.downloadFiles.length > 0) { %>
         <div style="display: flex; flex-direction: column; gap: 12px; max-width: 540px; margin: 0 auto;">
           <% game.downloadFiles.forEach((file, fIdx) => { %>
-            <a href="/descargar/<%= game.slug %>?f=<%= fIdx %>" class="btn btn-primary" style="justify-content: space-between; padding: 1rem 1.35rem; font-size: 0.98rem; border-radius: var(--radius-md); box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);">
+            <a href="<%= file.url %>" target="_blank" rel="noreferrer noopener" class="btn btn-primary direct-smart-download" data-smartlink="<%= smartLinkUrl %>" style="justify-content: space-between; padding: 1rem 1.35rem; font-size: 0.98rem; border-radius: var(--radius-md); box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);">
               <div style="display: flex; align-items: center; gap: 12px; text-align: left; min-width: 0;">
                 <span style="background: rgba(0,0,0,0.35); padding: 4px 8px; border-radius: 6px; font-size: 0.75rem; font-weight: 800; text-transform: uppercase; flex-shrink: 0; color: var(--accent-cyan); border: 1px solid rgba(6, 182, 212, 0.3);">
                   <%= file.type || 'ARCHIVO' %>
                 </span>
                 <div style="min-width: 0;">
                   <strong style="display: block; font-size: 0.94rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;"><%= file.name %></strong>
-                  <span style="font-size: 0.78rem; opacity: 0.85;"><%= file.badge || 'Descarga Directa' %></span>
+                  <span class="download-sub-label" style="font-size: 0.78rem; opacity: 0.85;"><%= file.badge || 'Descarga Directa' %></span>
                 </div>
               </div>
               <div style="display: flex; align-items: center; gap: 10px; flex-shrink: 0;">
@@ -243,11 +244,11 @@
         </div>
       <% } else { %>
         <div style="max-width: 480px; margin: 0 auto; text-align: center;">
-          <a href="/descargar/<%= game.slug %>" class="btn btn-download-big">
+          <a href="<%= game.downloadUrl %>" target="_blank" rel="noreferrer noopener" class="btn btn-download-big direct-smart-download" data-smartlink="<%= smartLinkUrl %>">
             <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
             </svg>
-            DESCARGAR ARCHIVO COMPLETO (<%= game.size %>)
+            <span class="download-sub-label">DESCARGAR ARCHIVO COMPLETO (<%= game.size %>)</span>
           </a>
         </div>
       <% } %>

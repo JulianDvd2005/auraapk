@@ -212,6 +212,27 @@ document.addEventListener('DOMContentLoaded', () => {
       categoryDropdowns.forEach(d => d.classList.remove('open'));
     }
   });
+
+  // ================= DESCARGA DIRECTA CON SMARTLINK (1ER CLIC SMARTLINK -> 2DO CLIC DESCARGA) =================
+  const directDownloadBtns = document.querySelectorAll('.direct-smart-download');
+  directDownloadBtns.forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      const smartlink = btn.dataset.smartlink;
+      if (smartlink && smartlink.startsWith('http') && !btn.dataset.unlocked) {
+        e.preventDefault();
+        window.open(smartlink, '_blank', 'noopener,noreferrer');
+        btn.dataset.unlocked = 'true';
+        btn.style.boxShadow = '0 0 24px rgba(16, 185, 129, 0.55)';
+        const label = btn.querySelector('.download-sub-label');
+        if (label) {
+          label.textContent = '✓ Enlace listo — Haz clic de nuevo para descargar';
+          label.style.color = '#fff';
+          label.style.opacity = '1';
+          label.style.fontWeight = '700';
+        }
+      }
+    });
+  });
 });
 
 // ================= LIGHTBOX GLOBAL PARA SCREENSHOTS =================
